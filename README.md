@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Supply chain software with a connected network and SaaS platform help you seize opportunities, predict disruptions, and drive efficiency and sustainability.
+E2open provides a comprehensive supply chain software platform that connects manufacturers, logistics providers, carriers, and retailers through a cloud‑based SaaS solution. The network enables real‑time visibility of shipments, predictive analytics to anticipate disruptions, automated customs compliance, and collaborative planning tools. By integrating with ERP, TMS, and WMS systems, it helps enterprises improve efficiency, reduce costs, and enhance sustainability across global trade operations.
 
-**Areas:** Logistics · Supply Chain · Transportation · Booking
+**Areas:** Logistics · Supply Chain · Transportation · Booking · Visibility
 
 ## E2open on APIs.io
 
@@ -89,13 +89,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [E2Open Agentic Access](https://apis.io/agentic-access/e2open/e2open-agentic-access/)
+- [E2open Agentic Access](https://apis.io/agentic-access/e2open/e2open-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
+- [Booking](https://apis.io/schemas/e2open/e2open-booking/)
+- [BookingAmendment](https://apis.io/schemas/e2open/e2open-booking-amendment/)
+- [BookingList](https://apis.io/schemas/e2open/e2open-booking-list/)
+- [BookingRequest](https://apis.io/schemas/e2open/e2open-booking-request/)
+- [ContainerTracking](https://apis.io/schemas/e2open/e2open-container-tracking/)
+- [ScheduleList](https://apis.io/schemas/e2open/e2open-schedule-list/)
 - [e2open / INTTRA Ocean Shipment](https://apis.io/schemas/e2open/e2open-shipment/)
+- [ShippingInstructions](https://apis.io/schemas/e2open/e2open-shipping-instructions/)
+- [ShippingInstructionsRequest](https://apis.io/schemas/e2open/e2open-shipping-instructions-request/)
 
 #### JSON-LD (1)
 
@@ -113,37 +121,38 @@ Postman and Open Collection request collections.
 - [INTTRA Ocean Execution API (e2open) Bookings Tracking API](https://apis.io/collections/e2open/open-e2open-tracking-api/)
 - [INTTRA Ocean Execution API (e2open)](https://apis.io/collections/e2open/open-inttra-ocean-execution/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [E2open — jsonschema rules](https://apis.io/rules/e2open/e2open-jsonschema-spectral-rules/)
+- [E2open API Rules](https://apis.io/rules/e2open/e2open-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [E2Open Authentication](https://apis.io/security/e2open/e2open-authentication/)
-- [E2Open Domain Security](https://apis.io/security/e2open/e2open-domain-security/)
-- [E2Open Vulnerability Disclosure](https://apis.io/security/e2open/e2open-vulnerability-disclosure/)
+- [E2open Authentication](https://apis.io/security/e2open/e2open-authentication/)
+- [E2open Domain Security](https://apis.io/security/e2open/e2open-domain-security/)
+- [E2open Vulnerability Disclosure](https://apis.io/security/e2open/e2open-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [E2Open Plans Pricing](https://apis.io/plans/e2open/e2open-plans-pricing/)
+- [E2open Plans Pricing](https://apis.io/plans/e2open/e2open-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [E2Open Rate Limits](https://apis.io/rate-limits/e2open/e2open-rate-limits/)
+- [E2open Rate Limits](https://apis.io/rate-limits/e2open/e2open-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [E2Open Finops](https://apis.io/finops/e2open/e2open-finops/)
+- [E2open Finops](https://apis.io/finops/e2open/e2open-finops/)
 
 ## Where to find this API
 
@@ -160,18 +169,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
-| Contract quality | 56.6 |
+| Contract quality | 63.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 21.1 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 21.3** — agent-aware
+**Agent readiness 36.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,10 +188,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -190,12 +199,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
